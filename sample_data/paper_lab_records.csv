@@ -1,0 +1,11 @@
+hospital_number,full_name,sex,date_of_birth,test_name,test_code,result_value,result_unit,result_date
+KGH/2024/00191,Amina Bello,female,1991-03-14,Haemoglobin,718-7,11.2,g/dL,2026-06-02
+KGH/2024/00191,Amina Bello,female,1991-03-14,Fasting Blood Sugar,1558-6,5.9,mmol/L,2026-06-02
+KGH/2024/00204,Chinedu Okafor,male,1978-11-02,Haemoglobin,718-7,14.6,g/dL,2026-06-03
+KGH/2024/00204,Chinedu Okafor,male,1978-11-02,Malaria Parasite,,Negative,,2026-06-03
+LSH/2026/01120,Tolu Adeyemi,female,2001-07-22,Haemoglobin,718-7,9.8,g/dL,2026-06-04
+LSH/2026/01120,Tolu Adeyemi,female,2001-07-22,White Blood Cell Count,6690-2,7.4,10*9/L,2026-06-04
+LSH/2026/01133,Ibrahim Musa,male,1965-01-09,Serum Creatinine,2160-0,98,umol/L,2026-06-05
+LSH/2026/01133,Ibrahim Musa,male,1965-01-09,Fasting Blood Sugar,1558-6,7.8,mmol/L,2026-06-05
+KGH/2024/00220,Ngozi Eze,female,1988-09-30,Haemoglobin,718-7,,g/dL,2026-06-06
+KGH/2024/00231,Sadiq Abubakar,male,,Haemoglobin,718-7,13.1,g/dL,2026-06-07
